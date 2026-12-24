@@ -48,19 +48,11 @@ for (const [id, category] of Object.entries(categories)) {
     fail(`metadata.categories.${id}.title 必须是非空字符串或带 en 的本地化文本`);
   }
 }
+if (data.metadata?.labels !== undefined && !isObject(data.metadata.labels)) {
+  fail('metadata.labels 必须是对象');
+}
 if (data.metadata?.sortKeys !== undefined) {
-  if (!isObject(data.metadata.sortKeys)) {
-    fail('metadata.sortKeys 必须是对象');
-  } else {
-    for (const [key, value] of Object.entries(data.metadata.sortKeys)) {
-      if (!isObject(value) || !isNonEmptyString(value.title)) {
-        fail(`metadata.sortKeys.${key}.title 必须是非空字符串`);
-      }
-      if (value.order !== undefined && !['asc', 'desc'].includes(value.order)) {
-        fail(`metadata.sortKeys.${key}.order 只能是 asc 或 desc`);
-      }
-    }
-  }
+  fail('metadata.sortKeys 由部署流程自动生成，不要在 index.json 中保存（下载量/Star 不在本仓库维护）');
 }
 
 if (!Array.isArray(data.plugins)) {
@@ -86,6 +78,7 @@ for (const [index, plugin] of plugins.entries()) {
   if (!isLocalizedText(plugin.description)) fail(`${label}.description 必须是非空字符串或带 en 的本地化文本`);
   if (!isNonEmptyString(plugin.author)) fail(`${label}.author 必须是非空字符串`);
   if (plugin.icon !== undefined && !isHttpUrl(plugin.icon)) fail(`${label}.icon 必须是 http(s) URL`);
+  if (plugin.homepage !== undefined && !isHttpUrl(plugin.homepage)) fail(`${label}.homepage 必须是 http(s) URL`);
   if (!isObject(plugin.repository) || !isHttpUrl(plugin.repository.url)) {
     fail(`${label}.repository.url 必须是 http(s) URL`);
   }
@@ -103,37 +96,11 @@ for (const [index, plugin] of plugins.entries()) {
       }
     }
     if (plugin.metadata.sortKeys !== undefined) {
-      if (!isObject(plugin.metadata.sortKeys)) {
-        fail(`${label}.metadata.sortKeys 必须是对象`);
-      } else {
-        for (const [key, value] of Object.entries(plugin.metadata.sortKeys)) {
-          if (typeof value !== 'number' || !Number.isFinite(value)) {
-            fail(`${label}.metadata.sortKeys.${key} 必须是有限数字`);
-          }
-        }
-      }
+      fail(`${label}.metadata.sortKeys 由部署流程自动生成，不要在 index.json 中保存（下载量/Star 不在本仓库维护）`);
     }
   }
-  if (!Array.isArray(plugin.versions) || plugin.versions.length === 0) {
-    fail(`${label}.versions 必须是非空数组`);
-  } else {
-    const seenVersions = new Set();
-    for (const [versionIndex, item] of plugin.versions.entries()) {
-      const versionAt = `${label}.versions[${versionIndex}]`;
-      if (!isObject(item)) {
-        fail(`${versionAt} 必须是对象`);
-        continue;
-      }
-      if (!isNonEmptyString(item.version)) fail(`${versionAt}.version 必须是非空字符串`);
-      if (seenVersions.has(item.version)) fail(`${versionAt}.version 重复`);
-      seenVersions.add(item.version);
-      if (!isObject(item.source) || !isNonEmptyString(item.source.type)) {
-        fail(`${versionAt}.source.type 必须是非空字符串`);
-      }
-      if (item.publishTimestamp !== undefined && (typeof item.publishTimestamp !== 'number' || !Number.isFinite(item.publishTimestamp))) {
-        fail(`${versionAt}.publishTimestamp 必须是有限数字`);
-      }
-    }
+  if (plugin.versions !== undefined) {
+    fail(`${label}.versions 由部署流程自动生成，不要在 index.json 中保存（版本号不在本仓库维护）`);
   }
 }
 
@@ -143,4 +110,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`index.json 校验通过：${plugins.length} 个插件，${Object.keys(categories).length} 个分类`);
+console.log(`index.json 校验通过：${plugins.length} 个插件，${Object.keys(categories).length} 个分类（源数据；版本/下载量/Star 由发布流程补齐）`);

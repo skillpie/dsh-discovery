@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Curated DSH plugin discovery index source for the official DSH plugin market.",
+  "description": "Curated DSH plugin metadata source; final market index is built and published locally.",
   "scripts": {
     "test": "node scripts/validate-index.mjs"
   }
