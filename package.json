@@ -1,0 +1,10 @@
+{
+  "name": "dsh-plugin-index",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Curated DSH plugin discovery index source for the official DSH plugin market.",
+  "scripts": {
+    "test": "node scripts/validate-index.mjs"
+  }
+}

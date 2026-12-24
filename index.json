@@ -1,0 +1,426 @@
+{
+  "format": 1,
+  "title": "社区精选",
+  "description": "SkillPie 收录的 DSH 精选插件目录",
+  "metadata": {
+    "categories": {
+      "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47": {
+        "title": "工作流效率"
+      },
+      "be48146f-0cb0-42b6-8f00-1ac42c837b10": {
+        "title": "界面增强"
+      },
+      "838d84e6-35e8-4dee-b88b-28bb07d76ffd": {
+        "title": "开发工具"
+      },
+      "014f8f9c-c152-4276-985d-341e65ef6511": {
+        "title": "模型账号"
+      },
+      "208dfe1b-1348-49d8-b4d1-e51a6bf5093d": {
+        "title": "Agent增强"
+      },
+      "595ed7b3-6f21-4d7e-95ee-0160384b9fec": {
+        "title": "系统工具"
+      },
+      "503ba4d3-0123-4321-a1d7-6447c47ac13a": {
+        "title": "文档渲染"
+      },
+      "d9998914-4e26-4d09-87ae-362d1a871de7": {
+        "title": "主题娱乐"
+      }
+    },
+    "labels": {},
+    "sortKeys": {
+      "downloads": {
+        "title": "下载量",
+        "order": "desc"
+      },
+      "stars": {
+        "title": "Stars",
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-project-report",
+      "title": "项目汇报",
+      "description": "Project report for DeepSeek Harness: manual & scheduled reports from git commits and session topics with a configurable daily cutover offset, plus optional automatic Moka overtime submission. Per-project built-in scheduling, no DSH timers needed.",
+      "author": "鹿Sir",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-project-report-icon.svg?v=2",
+      "metadata": {
+        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
+        "keywords": [
+          "日报",
+          "效率",
+          "Moka"
+        ],
+        "sortKeys": {
+          "downloads": 1218,
+          "stars": 15
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.12",
+          "publishTimestamp": 1798134008,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/skillpie/dsh-plugins"
+      }
+    },
+    {
+      "name": "dsh-gitx",
+      "title": "代码版本管理",
+      "description": "Git workbench for deepseek-harness: changelists, staging, history, branches, stashes and optional AI assistance",
+      "author": "鹿Sir",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-gitx-icon.svg?v=2",
+      "metadata": {
+        "category": "838d84e6-35e8-4dee-b88b-28bb07d76ffd",
+        "keywords": [
+          "Git",
+          "代码"
+        ],
+        "sortKeys": {
+          "downloads": 1697,
+          "stars": 17
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.7",
+          "publishTimestamp": 1798134002,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/skillpie/dsh-plugins"
+      }
+    },
+    {
+      "name": "billion-context",
+      "title": "百万上下文",
+      "description": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all",
+      "author": "ranxianglei",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-billion-context-icon.svg?v=2",
+      "metadata": {
+        "category": "208dfe1b-1348-49d8-b4d1-e51a6bf5093d",
+        "keywords": [
+          "上下文",
+          "压缩"
+        ],
+        "sortKeys": {
+          "downloads": 2734385,
+          "stars": 9703
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.219",
+          "publishTimestamp": 1798134005,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/ranxianglei/billion-context"
+      }
+    },
+    {
+      "name": "dsh-remote-relay",
+      "title": "远程控制",
+      "description": "Remote control for DeepSeek Harness: reach any host by its 8-digit code through a relay origin such as dsh.skillpie.cn.",
+      "author": "鹿Sir",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-remote-relay-icon.svg?v=2",
+      "metadata": {
+        "category": "595ed7b3-6f21-4d7e-95ee-0160384b9fec",
+        "keywords": [
+          "远程",
+          "公网"
+        ],
+        "sortKeys": {
+          "downloads": 6093,
+          "stars": 15
+        }
+      },
+      "versions": [
+        {
+          "version": "1.7.2",
+          "publishTimestamp": 1798134006,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/skillpie/dsh-plugins"
+      }
+    },
+    {
+      "name": "dsh-webkit",
+      "title": "网页工具箱",
+      "description": "Web toolbox for the right-Sidebar browser: element picker + free-size viewport.",
+      "author": "skillpie",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-webkit-icon.svg?v=2",
+      "metadata": {
+        "category": "503ba4d3-0123-4321-a1d7-6447c47ac13a",
+        "keywords": [
+          "浏览器",
+          "网页"
+        ],
+        "sortKeys": {
+          "downloads": 1486,
+          "stars": 17
+        }
+      },
+      "versions": [
+        {
+          "version": "1.6.7",
+          "publishTimestamp": 1798134007,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/skillpie/dsh-plugins"
+      }
+    },
+    {
+      "name": "dsh-tokenbank-provider",
+      "title": "TokenBank免费模型",
+      "description": "DSH免费共享模型、SKILL创作变现、查券助手，SkillPie 旗下TokenBank、技能市场、微小券一键装机。",
+      "author": "鹿Sir",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-tokenbank-provider-icon.svg?v=2",
+      "metadata": {
+        "category": "014f8f9c-c152-4276-985d-341e65ef6511",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 1541,
+          "stars": 14
+        }
+      },
+      "versions": [
+        {
+          "version": "2.0.14",
+          "publishTimestamp": 1798134021,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/skillpie/dsh-plugins"
+      }
+    },
+    {
+      "name": "dsh-vibedraw",
+      "title": "智能绘图",
+      "description": "Draw architecture, sequence, flow and other technical diagrams from one sentence (bundled /vibedraw skill) and keep them in a sidebar panel",
+      "author": "鹿Sir",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-vibedraw-icon.svg?v=2",
+      "metadata": {
+        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 1530,
+          "stars": 11
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1798134016,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/skillpie/dsh-plugins"
+      }
+    },
+    {
+      "name": "dsh-vibeboard",
+      "title": "数据看板",
+      "description": "Publish HTML data dashboards (Vibeboard) from the conversation and browse them in a sidebar panel with manual and scheduled refresh, optional query scripts backed by dsh-datasource, and theme-aware rendering.",
+      "author": "鹿Sir",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-vibeboard-icon.svg?v=2",
+      "metadata": {
+        "category": "838d84e6-35e8-4dee-b88b-28bb07d76ffd",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 4560,
+          "stars": 17
+        }
+      },
+      "versions": [
+        {
+          "version": "1.3.8",
+          "publishTimestamp": 1798134015,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/skillpie/dsh-plugins"
+      }
+    },
+    {
+      "name": "dsh-world",
+      "title": "数字世界",
+      "description": "Cross-session memory, persona and life routines for DSH, with a world console, tool-free compaction, native QQ and Windows WeChat messaging, group history and quoted replies",
+      "author": "chenkezhen",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-world-icon.jpg?v=2",
+      "metadata": {
+        "category": "d9998914-4e26-4d09-87ae-362d1a871de7",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 27682,
+          "stars": 688
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.3",
+          "publishTimestamp": 1798134015,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/chenkezhen480/dsh-world"
+      }
+    },
+    {
+      "name": "dsh-windows-mcp",
+      "title": "Windows 桌面自动化",
+      "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
+      "author": "dsh-windows-mcp contributors",
+      "metadata": {
+        "category": "595ed7b3-6f21-4d7e-95ee-0160384b9fec",
+        "keywords": [
+          "Windows",
+          "MCP",
+          "桌面自动化",
+          "Computer Use"
+        ],
+        "sortKeys": {
+          "downloads": 787737,
+          "stars": 4175
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.24",
+          "publishTimestamp": 1798134012,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/helloHub1212/dsh-windows-mcp"
+      }
+    },
+    {
+      "name": "@marsken/dsh-studio",
+      "title": "产研工作台",
+      "description": "DSH Studio: role-based multi-agent workspace (product / architect / developer / QA) with a live work board, GitLab + Feishu connection settings, all configurable from the web GUI.",
+      "author": "marsken",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-marsken-dsh-studio-icon.svg?v=2",
+      "metadata": {
+        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
+        "keywords": [
+          "看板",
+          "多Agent",
+          "需求管理",
+          "GitLab",
+          "飞书"
+        ],
+        "sortKeys": {
+          "downloads": 18750,
+          "stars": 44
+        }
+      },
+      "versions": [
+        {
+          "version": "0.25.7",
+          "publishTimestamp": 1798134011,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/marsken88/dsh-studio"
+      }
+    },
+    {
+      "name": "dsh-termbar",
+      "title": "终端栏",
+      "description": "终端栏：在 Web GUI 右上角工具区添加终端开关按钮，点按打开/关闭底部终端面板（参考 ZCodeOnline 的交互与逻辑）。",
+      "author": "鹿Sir",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-termbar-icon.svg?v=2",
+      "metadata": {
+        "category": "838d84e6-35e8-4dee-b88b-28bb07d76ffd",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 1182,
+          "stars": 11
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.9",
+          "publishTimestamp": 1798134010,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/skillpie/dsh-plugins"
+      }
+    },
+    {
+      "name": "dsh-datasource",
+      "title": "数据源",
+      "description": "Connect to databases in DeepSeek Harness (DSH), then query and edit data right in the conversation.",
+      "author": "鹿Sir",
+      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-datasource-icon.svg?v=2",
+      "metadata": {
+        "category": "838d84e6-35e8-4dee-b88b-28bb07d76ffd",
+        "keywords": [
+          "数据库",
+          "SQL"
+        ],
+        "sortKeys": {
+          "downloads": 3228,
+          "stars": 14
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.24",
+          "publishTimestamp": 1798134009,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/skillpie/dsh-plugins"
+      }
+    }
+  ]
+}
