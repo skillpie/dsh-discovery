@@ -9,6 +9,11 @@ const errors = [];
 const fail = (message) => errors.push(message);
 const isObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 const isNonEmptyString = (value) => typeof value === 'string' && value.trim().length > 0;
+const isLocalizedText = (value) =>
+  isNonEmptyString(value) ||
+  (isObject(value) &&
+    Object.hasOwn(value, 'en') &&
+    Object.entries(value).every(([language, text]) => /^[a-z]{2,8}(?:-[a-z0-9]{1,8})*$/u.test(language) && isNonEmptyString(text)));
 const isHttpUrl = (value) => {
   if (!isNonEmptyString(value)) return false;
   try {
@@ -39,8 +44,8 @@ const categories = isObject(data.metadata?.categories) ? data.metadata.categorie
 if (!isObject(data.metadata)) fail('metadata 必须是对象');
 if (!isObject(data.metadata?.categories)) fail('metadata.categories 必须是对象');
 for (const [id, category] of Object.entries(categories)) {
-  if (!isObject(category) || !isNonEmptyString(category.title)) {
-    fail(`metadata.categories.${id}.title 必须是非空字符串`);
+  if (!isObject(category) || !isLocalizedText(category.title)) {
+    fail(`metadata.categories.${id}.title 必须是非空字符串或带 en 的本地化文本`);
   }
 }
 if (data.metadata?.sortKeys !== undefined) {
@@ -77,8 +82,8 @@ for (const [index, plugin] of plugins.entries()) {
   if (seenNamesLower.has(String(plugin.name).toLowerCase())) fail(`${label}.name 与其他插件大小写不敏感重复`);
   seenNames.add(plugin.name);
   seenNamesLower.add(String(plugin.name).toLowerCase());
-  if (!isNonEmptyString(plugin.title)) fail(`${label}.title 必须是非空字符串`);
-  if (!isNonEmptyString(plugin.description)) fail(`${label}.description 必须是非空字符串`);
+  if (!isLocalizedText(plugin.title)) fail(`${label}.title 必须是非空字符串或带 en 的本地化文本`);
+  if (!isLocalizedText(plugin.description)) fail(`${label}.description 必须是非空字符串或带 en 的本地化文本`);
   if (!isNonEmptyString(plugin.author)) fail(`${label}.author 必须是非空字符串`);
   if (plugin.icon !== undefined && !isHttpUrl(plugin.icon)) fail(`${label}.icon 必须是 http(s) URL`);
   if (!isObject(plugin.repository) || !isHttpUrl(plugin.repository.url)) {

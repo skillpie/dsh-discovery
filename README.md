@@ -2,7 +2,7 @@
 
 SkillPie 维护的 DSH 插件精选索引源。仓库根目录的 [`index.json`](index.json) 采用 DSH 官方自定义插件市场索引格式（`format: 1`），可以直接作为插件市场的索引源读取。
 
-当前收录 13 个插件，来自 `https://skillpie.cn/api/plugins/index.json`。
+当前收录 1000 个插件：保留原有 13 个 SkillPie/合作插件，并精选收录 dsh-m 与 dshmarket 目录中的热门插件（数据快照 2026-12-24）。新收录条目的排序依据为下载量与 Stars 综合分，dsh-m 的人工精选条目优先放在前面。
 
 ## 使用方式
 
