@@ -423,39 +423,6 @@
       }
     },
     {
-      "name": "dsh-m",
-      "title": "DSH Marketplace",
-      "description": {
-        "zh": "自定义清单的 DSH 插件市场：社区与精选双目录，收录/安装/卸载/升级，agent 工具与 dshm CLI，支持 web 与 desktop。",
-        "en": "Plugin marketplace for DSH: community and curated catalogs, install/uninstall/upgrade, agent tools and dshm CLI."
-      },
-      "author": "iasiv5",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [
-          "市场",
-          "插件管理"
-        ],
-        "sortKeys": {
-          "downloads": 270794,
-          "stars": 39
-        }
-      },
-      "versions": [
-        {
-          "version": "0.13.5",
-          "publishTimestamp": 1792540800,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/iasiv5/dsh-m"
-      },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-m@0/icon.svg"
-    },
-    {
       "name": "@iasiv5/dsh-skins",
       "title": "DSH Skins",
       "description": {
@@ -592,40 +559,6 @@
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "icon": "https://cdn.jsdelivr.net/npm/dsh-better-sidebar@0/icon.svg"
-    },
-    {
-      "name": "dshmarket",
-      "title": "DSH Market",
-      "description": {
-        "zh": "可视化插件市场：浏览、搜索社区插件并一键安装，主题一键热切换，详见仓库。",
-        "en": "Visual plugin marketplace: browse and search community plugins, one-click install, one-click theme switching. See repo."
-      },
-      "author": "dsh-market",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [
-          "市场",
-          "插件管理",
-          "主题"
-        ],
-        "sortKeys": {
-          "downloads": 1924146,
-          "stars": 15361
-        }
-      },
-      "versions": [
-        {
-          "version": "1.88.10",
-          "publishTimestamp": 1786665600,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/dsh-market/dsh-market"
-      },
-      "icon": "https://cdn.jsdelivr.net/npm/dshmarket@1/assets/logo.svg"
     },
     {
       "name": "dsh-context",
@@ -5886,36 +5819,6 @@
       "icon": "https://raw.githubusercontent.com/pscly/dsh-sub2api/main/assets/icon-180.png"
     },
     {
-      "name": "dsh-plugin-shop",
-      "title": "Plugin Shop",
-      "description": {
-        "zh": "从 npm 与 GitHub 每日采集的 DSH 插件目录：一键安装、启停、更新与卸载；装前就给出 dsh 会拒绝的原因与豁免命令；安装前的事实（engines.dsh、依赖数、bin 名、安装脚本）、回滚与收藏。",
-        "en": "A browsable daily catalog of DeepSeek Harness plugins harvested from npm and GitHub: one-click install, enable/disable, update and uninstall, the reason dsh would refuse an install shown before you press it, prepurchase facts (engines.dsh, dependency count, bin names, install scripts), rollback and favorites."
-      },
-      "author": "LivXue",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [],
-        "sortKeys": {
-          "downloads": 5880,
-          "stars": 614
-        }
-      },
-      "versions": [
-        {
-          "version": "0.9.6",
-          "publishTimestamp": 1794528000,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/LivXue/dsh-plugin-shop/tree/main/packages/dsh-plugin-shop"
-      },
-      "icon": "https://raw.githubusercontent.com/LivXue/dsh-plugin-shop/main/packages/dsh-plugin-shop/assets/icon.png"
-    },
-    {
       "name": "@ggboy123/dsh-paper-reader",
       "title": "Paper Reader",
       "description": {
@@ -7553,35 +7456,6 @@
       ],
       "repository": {
         "url": "https://github.com/Lenonss/DSH_VsCodeMode"
-      }
-    },
-    {
-      "name": "dsh-find-plugin",
-      "title": "Find Plugin",
-      "description": {
-        "zh": "会话内直接找插件：按关键词/分类搜索本精选 registry，返回描述与可直接执行的安装命令。",
-        "en": "Find plugins without leaving the agent: search this curated registry by keyword or category, with ready-to-run install commands."
-      },
-      "author": "awesome-dsh-plugin",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [],
-        "sortKeys": {
-          "downloads": 6699,
-          "stars": 248
-        }
-      },
-      "versions": [
-        {
-          "version": "0.4.0",
-          "publishTimestamp": 1786665600,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/awesome-dsh-plugin/dsh-find-plugin"
       }
     },
     {
@@ -13588,35 +13462,6 @@
       }
     },
     {
-      "name": "dsh-find-plugins",
-      "title": "Find Plugins",
-      "description": {
-        "zh": "跨多个社区目录并叠加 GitHub 与 npm 实时搜索来找 DSH 插件，按相关度、可信度、新鲜度与有界热度排序，而不是只看 star。",
-        "en": "Find DSH plugins across several community catalogs plus live GitHub and npm search, ranked by relevance, trust, freshness and bounded popularity instead of stars alone."
-      },
-      "author": "Eray114514",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [],
-        "sortKeys": {
-          "downloads": 8980,
-          "stars": 26
-        }
-      },
-      "versions": [
-        {
-          "version": "0.3.1",
-          "publishTimestamp": 1792540800,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/Eray114514/dsh-find-plugins"
-      }
-    },
-    {
       "name": "dsh-botgroup",
       "title": "Bot",
       "description": {
@@ -14461,36 +14306,6 @@
       "repository": {
         "url": "https://github.com/GooDAnDReaDY/dsh-voice"
       }
-    },
-    {
-      "name": "dsh-agent-plugins-market",
-      "title": "Agent Plugins Market",
-      "description": {
-        "zh": "技能与扩展管理器：Claude Code、Codex、Cursor、Kimi 的插件仓库原样安装、无需转换，在同一个图形界面工作区里管理技能、命令、MCP 服务与 hooks，并用扩展预设决定每个会话带哪些扩展。",
-        "en": "Skills and extensions manager that installs Claude Code, Codex, Cursor and Kimi plugin repositories as they are, with no conversion, manages skills, commands, MCP servers and hooks in one Web GUI workspace, and lets each session choose which extensions it carries."
-      },
-      "author": "Sivan757",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [],
-        "sortKeys": {
-          "downloads": 7692,
-          "stars": 28
-        }
-      },
-      "versions": [
-        {
-          "version": "0.17.0",
-          "publishTimestamp": 1792540800,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/Sivan757/dsh-agent-plugins-market"
-      },
-      "icon": "https://raw.githubusercontent.com/Sivan757/dsh-agent-plugins-market/main/assets/dsh-agent-plugins.png"
     },
     {
       "name": "@avernet-plugin/deepseek-harness-channel-bcn",
@@ -16876,35 +16691,6 @@
       ],
       "repository": {
         "url": "https://github.com/baixianger/dsh-chat"
-      }
-    },
-    {
-      "name": "omnimux-market",
-      "title": "Omnimux Client",
-      "description": {
-        "zh": "DeepSeek Harness 插件与技能市场面板，提供技能、插件、专家与连接器四个标签页，支持搜索并安装技能、社区插件、内置专家预设与托管 MCP 连接器。",
-        "en": "Plugin and skill market panel for DeepSeek Harness with four tabs (Skills, Plugins, Experts, and Connectors) for searching and installing skills, community plugins, bundled expert presets, and managed MCP connectors."
-      },
-      "author": "omnimux-ai",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [],
-        "sortKeys": {
-          "downloads": 2190,
-          "stars": 185
-        }
-      },
-      "versions": [
-        {
-          "version": "0.2.13-omni.9",
-          "publishTimestamp": 1795737600,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/omnimux-ai/omnimux-client/tree/main/plugins/plugins/omnimux-market"
       }
     },
     {
@@ -25288,35 +25074,6 @@
       }
     },
     {
-      "name": "dsh-research",
-      "title": "Research",
-      "description": {
-        "zh": "精选科研插件市场：在设置里加一页「科研插件」，收录逐个读过代码的文献检索、文献管理、写作与科研工作台插件——一键安装、更新、卸载并钉住审读过的版本，面板内重启，只发一个网络请求（拉取自家目录）。",
-        "en": "Curated research plugin market: adds a Research plugins page to Settings with hand-reviewed plugins for literature search, reference management, writing and workbenches — one-click install, update and remove pinned to the reviewed version, restart from the panel, and exactly one network request (its own catalog)."
-      },
-      "author": "dsh-research",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [],
-        "sortKeys": {
-          "downloads": 4882,
-          "stars": 12
-        }
-      },
-      "versions": [
-        {
-          "version": "0.4.8",
-          "publishTimestamp": 1792540800,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/dsh-research/dsh-research"
-      }
-    },
-    {
       "name": "dsh-dania-voice",
       "title": "Dania Voice",
       "description": {
@@ -26426,35 +26183,6 @@
       }
     },
     {
-      "name": "@sanqi-normal/dsh-webui-market-plugin",
-      "title": "Webui Market Plugin",
-      "description": {
-        "zh": "dsh Web GUI 内的社区插件市场：浏览 awesome-dsh-plugin.com 目录，从 设置 → 插件 → 插件市场 安装/卸载插件到 profile。",
-        "en": "In-harness plugin market for the dsh web GUI: browse the awesome-dsh-plugin.com catalog and install/uninstall plugins into a profile from Settings → Plugins → Plugin Market."
-      },
-      "author": "Sanqi-normal",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [],
-        "sortKeys": {
-          "downloads": 1479,
-          "stars": 105
-        }
-      },
-      "versions": [
-        {
-          "version": "0.5.5",
-          "publishTimestamp": 1786665600,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin"
-      }
-    },
-    {
       "name": "dsh-effort-cycle",
       "title": "Effort Cycle",
       "description": {
@@ -27155,35 +26883,6 @@
       }
     },
     {
-      "name": "@oxmumu3/dsh-plugin-finder",
-      "title": "Plugin Finder",
-      "description": {
-        "zh": "从用户目标匹配社区插件并阅读作者资料，形成插件方案，在同一工作台衔接安装和任务执行，保存历史与反馈。",
-        "en": "Turns a user goal into a plugin plan using community catalogs and author documentation, then continues through installation and task execution in one workbench with saved history and feedback."
-      },
-      "author": "oxmumu3",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [],
-        "sortKeys": {
-          "downloads": 6096,
-          "stars": 6
-        }
-      },
-      "versions": [
-        {
-          "version": "0.18.0",
-          "publishTimestamp": 1792540800,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/oxmumu3/dsh-plugin-finder"
-      }
-    },
-    {
       "name": "dsh-piggy",
       "title": "Piggy",
       "description": {
@@ -27562,35 +27261,6 @@
       ],
       "repository": {
         "url": "https://github.com/ikevss/dsh-ima"
-      }
-    },
-    {
-      "name": "universal-plugin-hub",
-      "title": "Universal Plugin Hub",
-      "description": {
-        "zh": "在 DSH 中使用 Claude Code、Codex 等软件生态的插件，一站式管理插件、Skills 与 MCP。支持添加 Git 插件源和 marketplace、上传插件和 Skills、添加 MCP 服务器，自动扫描并开关本地 Skills，接入插件提供的子代理、MCP、Hooks 与 LSP。",
-        "en": "Use plugins from ecosystems such as Claude Code and Codex in DSH: add Git plugin sources and marketplaces, upload plugins and skills, add MCP servers, automatically discover and toggle local skills, and manage plugins, skills and MCP in one place, including plugin-provided subagents, Hooks and LSP."
-      },
-      "author": "Ultmebius",
-      "metadata": {
-        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
-        "keywords": [],
-        "sortKeys": {
-          "downloads": 3529,
-          "stars": 17
-        }
-      },
-      "versions": [
-        {
-          "version": "2.1.0",
-          "publishTimestamp": 1792540800,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "repository": {
-        "url": "https://github.com/Ultmebius/universal-plugin-hub"
       }
     },
     {
@@ -29343,6 +29013,329 @@
         "url": "https://github.com/juliiiiiiiu/my-cozy-dsh"
       },
       "icon": "https://raw.githubusercontent.com/juliiiiiiiu/my-cozy-dsh/main/icon.png"
+    },
+    {
+      "name": "dsh-markdown-studio",
+      "title": "Markdown Studio",
+      "description": {
+        "zh": "本地优先的 Markdown 写作与微信公众号排版工作台：提供 CodeMirror 6 编辑器、手机/桌面与暗黑模式实时预览、8 套内置主题与自定义 CSS 主题、MathJax 3 公式、Mermaid 11 图表、本机图片托管、一键复制内联样式 HTML 及可选 SKILL.md 写作技能与行内 Diff 审查。",
+        "en": "Local-first Markdown writing and WeChat Official Account typesetting studio: CodeMirror 6 editor, live mobile/desktop and dark-mode preview across 8 built-in themes and custom CSS themes, MathJax 3, Mermaid 11, local image hosting, one-click inline-styled HTML copy, and optional SKILL.md writing skills with inline diff review."
+      },
+      "author": "Geekhyt",
+      "metadata": {
+        "category": "503ba4d3-0123-4321-a1d7-6447c47ac13a",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 4691,
+          "stars": 8
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.25",
+          "publishTimestamp": 1795219200,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/Geekhyt/dsh-markdown-studio"
+      },
+      "icon": "https://raw.githubusercontent.com/Geekhyt/dsh-markdown-studio/main/assets/icon-180.png"
+    },
+    {
+      "name": "@txc2768651338/dsh-effort-slider",
+      "title": "Effort Slider",
+      "description": {
+        "zh": "仿 Claude Code 的推理等级滑块：无极拖动、松手吸附、WebGL 火焰跟随，任何自定义第三方模型/提供商都能获得真实生效的思考强度调节。",
+        "en": "A Claude Code-style reasoning-effort slider for the DSH Web UI: stepless drag, snap-on-release, a WebGL fire trail, and real, working thinking-effort control for any custom third-party model or provider."
+      },
+      "author": "2768651338",
+      "metadata": {
+        "category": "be48146f-0cb0-42b6-8f00-1ac42c837b10",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 2897,
+          "stars": 21
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.0",
+          "publishTimestamp": 1792540800,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/2768651338/dsh-effort-slider"
+      }
+    },
+    {
+      "name": "dsh-quota",
+      "title": "Quota",
+      "description": {
+        "zh": "右下角「会员额度」悬浮球与面板，聚合各 AI 平台套餐额度（Kimi Code、DeepSeek、智谱 Coding Plan、BigModel、通义千问、超算、TokenRouter、SupaWriter），API key 自动同步自 DSH 凭证域，彩色进度条展示用量。",
+        "en": "Bottom-right quota pill and panel aggregating membership quotas across AI platforms (Kimi Code, DeepSeek, Zhipu Coding Plan, BigModel, Qwen, Scnet, TokenRouter, SupaWriter), auto-syncing API keys from the DSH credentials domain with colored usage bars."
+      },
+      "author": "Minokun",
+      "metadata": {
+        "category": "014f8f9c-c152-4276-985d-341e65ef6511",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 4687,
+          "stars": 8
+        }
+      },
+      "versions": [
+        {
+          "version": "0.16.3",
+          "publishTimestamp": 1792540800,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/Minokun/dsh-quota"
+      }
+    },
+    {
+      "name": "dsh-pdf-workbench",
+      "title": "Pdf Workbench",
+      "description": {
+        "zh": "在 DeepSeek Harness（DSH）里精读数学与专业教材：边读边问，每问自带书名、章节和页码；生成本节笔记（原文、例子、按例子的证明、检验理解），把答疑与错因收入笔记，习题可生成解答或拆成一步步能做的题。笔记、习题与阅读器在同一插件页签中以 HTML 呈现，可离线查看、打印；也支持按章拆分、批注、翻译、白纸与扫描章 OCR。目前只支持 PDF，适配 Windows 10/11。",
+        "en": "Close-read math and technical textbooks in DeepSeek Harness (DSH): ask as you read with the book, chapter and page in context; generate section notes with original statements, examples, example-based proofs and self-tests; absorb Q&A into notes; solve exercises or break them into smaller steps. Notes, exercises and the reader share tabs in one plugin page, with offline HTML pages you can print. Also supports chapter splitting, annotation, translation, an infinite whiteboard and per-chapter OCR for scans. PDF only; Windows 10/11."
+      },
+      "author": "minggemofashi",
+      "metadata": {
+        "category": "503ba4d3-0123-4321-a1d7-6447c47ac13a",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 7243,
+          "stars": 3
+        }
+      },
+      "versions": [
+        {
+          "version": "2.2.2",
+          "publishTimestamp": 1795305600,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/minggemofashi/dsh-pdf-workbench"
+      }
+    },
+    {
+      "name": "dsh-ptc-cordis-preset",
+      "title": "Ptc Cordis Preset",
+      "description": {
+        "zh": "为 DeepSeek Harness 提供的 Agent 预设：在 PTC 编码模式之上叠加自引用 Cordis 工具集（动态插件、运行时检视）与预设编写技能；物化文件带逐文件 sha256 标记，用户改过的预设升级与卸载时都不会被覆盖。",
+        "en": "Agent preset for DeepSeek Harness that layers the self-referential Cordis toolset (dynamic plugins, runtime inspection) and preset-authoring skills onto the PTC Code-Mode preset; materialized files carry per-file sha256 markers, so user-edited presets are never overwritten on upgrade or uninstall."
+      },
+      "author": "KannaKuron",
+      "metadata": {
+        "category": "838d84e6-35e8-4dee-b88b-28bb07d76ffd",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 4196,
+          "stars": 10
+        }
+      },
+      "versions": [
+        {
+          "version": "0.33.0",
+          "publishTimestamp": 1792540800,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/KannaKuron/dsh-ptc-cordis-preset"
+      }
+    },
+    {
+      "name": "@cveo/dsh-digital-earth",
+      "title": "Digital Earth",
+      "description": {
+        "zh": "数字地球：在对话旁边打开三维地球，加载城市模型或实景三维数据就能浏览；量距离、截图、做淹没和日照分析，也可以一句话让 AI 代劳（支持 3D Tiles / 3DGS）。",
+        "en": "Digital Earth: opens a 3D globe beside the chat where you can load city models or drone-scanned scenes, measure distances, take screenshots, and run flood or sunlight analysis — or just ask the AI to do it (3D Tiles / 3DGS)."
+      },
+      "author": "CVEO",
+      "metadata": {
+        "category": "be48146f-0cb0-42b6-8f00-1ac42c837b10",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 2820,
+          "stars": 22
+        }
+      },
+      "versions": [
+        {
+          "version": "2.0.1",
+          "publishTimestamp": 1794355200,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/CVEO/dsh-digital-earth"
+      },
+      "icon": "https://raw.githubusercontent.com/CVEO/dsh-digital-earth/main/assets/icon.png"
+    },
+    {
+      "name": "dsh-plugin-litsearch",
+      "title": "Plugin Litsearch",
+      "description": {
+        "zh": "大模型对话主导的多轮文献检索：右侧栏可视化展示结果、轮次与全文可用性；覆盖 PubMed、Europe PMC、OpenAlex、Crossref、Semantic Scholar、arXiv、PubTator、DOAJ、OpenReview、OpenAIRE 十家免费源，可下载 PDF、导出引文、存 Zotero。",
+        "en": "Model-driven, multi-round literature search in chat: the sidebar visualizes results, rounds and full-text availability, across ten free sources — PubMed, Europe PMC, OpenAlex, Crossref, Semantic Scholar, arXiv, PubTator, DOAJ, OpenReview and OpenAIRE — with PDF download, citation export and Zotero from either side."
+      },
+      "author": "peijiping",
+      "metadata": {
+        "category": "838d84e6-35e8-4dee-b88b-28bb07d76ffd",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 6406,
+          "stars": 4
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.0",
+          "publishTimestamp": 1795046400,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/peijiping/dsh-plugin-litsearch"
+      }
+    },
+    {
+      "name": "dsh-daruma",
+      "title": "Daruma",
+      "description": {
+        "zh": "渠道开始失败时不让长任务中断：内置重试放弃后 daruma 接管，对连续 429/5xx 或终止性错误跳闸自愈断路器，把下一个请求切到链上的其他渠道。支持 DSH 0.1.x 与 0.2.x 宿主，含已实测故障转移与备用管理 RPC 的 0.2.1-rc.2。备用渠道可在设置页或输入框旁的面板挑选，两处即时同步；每次切换落盘成可审计的 JSONL 日志。切换只记入这份审计日志，不再写入会话内的提示行——宿主不认识的插件事件类型会让整段会话加载失败。",
+        "en": "Keeps long DSH sessions alive when a model channel starts failing: daruma takes over after the in-box retry gives up, trips a self-healing circuit breaker on repeated 429/5xx or a terminal error, and moves the next request to another channel in your chain. Works on DSH 0.1.x and 0.2.x hosts, including 0.2.1-rc.2 with verified failover and backup-management RPC. The backup can be picked in Settings or from a panel beside the composer — both stay in sync — with a durable JSONL audit log for every switch. Channel switches are recorded in that audit log instead of as in-conversation notice rows, because a plugin session event of a type the host does not know makes it refuse to load the whole session."
+      },
+      "author": "SISCHOI",
+      "metadata": {
+        "category": "014f8f9c-c152-4276-985d-341e65ef6511",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 1172,
+          "stars": 116
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.11",
+          "publishTimestamp": 1792540800,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/SISCHOI/daruma/tree/main/packages/dsh-daruma"
+      }
+    },
+    {
+      "name": "dsh-plugin-upgrader",
+      "title": "Plugin Upgrader",
+      "description": {
+        "zh": "在「插件」页新增「版本」标签：一键升级，能就地替换时就地替换（不卸载、启用状态保留；拿不到 profile 写入锁时退回卸载再装，并在日志写明走了哪条路），实时显示 pnpm 输出、每步耗时并可取消，列出全部已发布版本并一键回滚，每个版本先与当前运行的 DSH 核对，装不了的标出并禁用按钮，回滚时装回却无法激活的情况与包丢失分开说明，profile manifest 读写走 harness 自己的写入锁，升级失败后按包各留一条可恢复的 journal 记录，标出镜像落后上游的缺口，安装源可选并写进 profile。",
+        "en": "A Versions tab on the Plugins page: one-click upgrades that replace the plugin in place where they can (no uninstall, enabled state preserved, falling back to remove + reinstall with the reason logged when the profile writer lock is busy), live pnpm output with per-step timing and cancel, the full published version history with one-click rollback, every version checked against the running DSH so incompatible ones are marked and blocked, a rollback that installs the old version but cannot activate it reported separately from a lost package, profile manifest writes taken under the harness writer lock with one recoverable journal record per package after a failed upgrade, mirror-gap warnings, and a selectable npm registry saved in the profile."
+      },
+      "author": "zuwenyin",
+      "metadata": {
+        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 6404,
+          "stars": 4
+        }
+      },
+      "versions": [
+        {
+          "version": "1.12.2",
+          "publishTimestamp": 1792713600,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/zuwenyin/dsh-plugin-upgrader"
+      },
+      "icon": "https://raw.githubusercontent.com/zuwenyin/dsh-plugin-upgrader/main/assets/icon-180.png"
+    },
+    {
+      "name": "dsh-mo-anything",
+      "title": "Mo Anything",
+      "description": {
+        "zh": "在 DeepSeek Harness 中通过可配置的模型服务生成和编辑图像、音频与视频，并在本机抽取视频帧或转写语音。",
+        "en": "Generate and edit images, audio, and video in DeepSeek Harness with configurable model providers, and extract video frames or transcribe audio on the host."
+      },
+      "author": "CM-Silence",
+      "metadata": {
+        "category": "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 5341,
+          "stars": 6
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.4",
+          "publishTimestamp": 1797552000,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/CM-Silence/dsh-mo-anything"
+      },
+      "icon": "https://raw.githubusercontent.com/CM-Silence/dsh-mo-anything/master/icon.png"
+    },
+    {
+      "name": "dsh-official-homepage-theme",
+      "title": "Official Homepage Theme",
+      "description": {
+        "zh": "复刻 DeepSeek Harness 首页视觉的 Web 主题，提供流体背景、鼠标弹性网格、动态小鱼与可调节效果。",
+        "en": "A web theme recreating the DeepSeek Harness homepage with a fluid background, an elastic pointer grid, animated fish, and adjustable effects."
+      },
+      "author": "JohnnyTing",
+      "metadata": {
+        "category": "d9998914-4e26-4d09-87ae-362d1a871de7",
+        "keywords": [],
+        "sortKeys": {
+          "downloads": 2690,
+          "stars": 24
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.14",
+          "publishTimestamp": 1792540800,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/JohnnyTing/dsh-official-homepage-theme"
+      }
     }
   ]
 }
