@@ -10,8 +10,6 @@ https://skillpie.cn/api/plugins/index.json
 
 > 仓库根目录的 [`index.json`](index.json) 是收录源数据，经过本地发布流程补全数据后才是可被 DSH 消费的最终索引。
 
-当前首版收录 5000 个插件：从原有候选插件中按综合质量评分筛选（近一周 npm 下载量 65% + GitHub Stars 35%，均取对数），并保留 SkillPie 推广位与精选位。不收录插件市场类竞品。
-
 ## 参与维护
 
 `index.json` 支持通过 Pull Request 更新。提交 PR 时只需要提供/修改收录信息，不需要填写版本号、下载量、Star 数：
