@@ -1,4 +1,4 @@
-# dsh-plugin-index
+# dsh-discovery
 
 SkillPie 维护的 DSH 插件精选源数据仓库。
 
@@ -38,3 +38,7 @@ node scripts/validate-index.mjs
 # 或
 npm test
 ```
+
+## 许可
+
+项目采用 [MIT License](LICENSE) 授权。

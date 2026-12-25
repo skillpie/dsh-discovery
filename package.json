@@ -1,8 +1,9 @@
 {
-  "name": "dsh-plugin-index",
+  "name": "dsh-discovery",
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "description": "Curated DSH plugin metadata source; final market index is built and published locally.",
   "scripts": {
     "test": "node scripts/validate-index.mjs"
