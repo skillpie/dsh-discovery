@@ -23,6 +23,11 @@ const isHttpUrl = (value) => {
     return false;
   }
 };
+const isSafeDirectory = (value) =>
+  isNonEmptyString(value) &&
+  value.split('/').every(
+    (segment) => segment.length > 0 && segment !== '.' && segment !== '..' && /^[A-Za-z0-9._@+-]+$/u.test(segment),
+  );
 
 let data;
 try {
@@ -37,8 +42,8 @@ if (!isObject(data)) {
   process.exit(1);
 }
 if (data.format !== 1) fail('format 必须为 1');
-if (!isNonEmptyString(data.title)) fail('title 必须是非空字符串');
-if (!isNonEmptyString(data.description)) fail('description 必须是非空字符串');
+if (!isLocalizedText(data.title)) fail('title 必须是非空字符串或带 en 的本地化文本');
+if (!isLocalizedText(data.description)) fail('description 必须是非空字符串或带 en 的本地化文本');
 
 const categories = isObject(data.metadata?.categories) ? data.metadata.categories : {};
 if (!isObject(data.metadata)) fail('metadata 必须是对象');
@@ -48,8 +53,17 @@ for (const [id, category] of Object.entries(categories)) {
     fail(`metadata.categories.${id}.title 必须是非空字符串或带 en 的本地化文本`);
   }
 }
-if (data.metadata?.labels !== undefined && !isObject(data.metadata.labels)) {
-  fail('metadata.labels 必须是对象');
+const labels = isObject(data.metadata?.labels) ? data.metadata.labels : {};
+if (data.metadata?.labels !== undefined) {
+  if (!isObject(data.metadata.labels)) {
+    fail('metadata.labels 必须是对象');
+  } else {
+    for (const [id, definition] of Object.entries(labels)) {
+      if (!isObject(definition) || !isLocalizedText(definition.title)) {
+        fail(`metadata.labels.${id}.title 必须是非空字符串或带 en 的本地化文本`);
+      }
+    }
+  }
 }
 if (data.metadata?.sortKeys !== undefined) {
   fail('metadata.sortKeys 由部署流程自动生成，不要在 index.json 中保存（下载量/Star 不在本仓库维护）');
@@ -81,6 +95,8 @@ for (const [index, plugin] of plugins.entries()) {
   if (plugin.homepage !== undefined && !isHttpUrl(plugin.homepage)) fail(`${label}.homepage 必须是 http(s) URL`);
   if (!isObject(plugin.repository) || !isHttpUrl(plugin.repository.url)) {
     fail(`${label}.repository.url 必须是 http(s) URL`);
+  } else if (plugin.repository.directory !== undefined && !isSafeDirectory(plugin.repository.directory)) {
+    fail(`${label}.repository.directory 必须是安全的相对 POSIX 路径`);
   }
   if (!isObject(plugin.metadata)) {
     fail(`${label}.metadata 必须是对象`);
@@ -93,6 +109,18 @@ for (const [index, plugin] of plugins.entries()) {
     if (plugin.metadata.keywords !== undefined) {
       if (!Array.isArray(plugin.metadata.keywords) || plugin.metadata.keywords.some((word) => typeof word !== 'string')) {
         fail(`${label}.metadata.keywords 必须是字符串数组`);
+      }
+    }
+    if (plugin.metadata.labels !== undefined) {
+      if (!Array.isArray(plugin.metadata.labels) || plugin.metadata.labels.some((id) => !isNonEmptyString(id))) {
+        fail(`${label}.metadata.labels 必须是字符串数组`);
+      } else {
+        const seenLabels = new Set();
+        for (const id of plugin.metadata.labels) {
+          if (seenLabels.has(id)) fail(`${label}.metadata.labels 不能重复引用 ${id}`);
+          seenLabels.add(id);
+          if (!Object.hasOwn(labels, id)) fail(`${label}.metadata.labels 引用了未定义的标签: ${id}`);
+        }
       }
     }
     if (plugin.metadata.sortKeys !== undefined) {
@@ -110,4 +138,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`index.json 校验通过：${plugins.length} 个插件，${Object.keys(categories).length} 个分类（源数据；版本/下载量/Star 由发布流程补齐）`);
+console.log(`index.json 校验通过：${plugins.length} 个插件，${Object.keys(categories).length} 个分类，${Object.keys(labels).length} 个标签（源数据；版本/下载量/Star 由发布流程补齐）`);

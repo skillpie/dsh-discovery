@@ -2,7 +2,7 @@
 
 SkillPie 维护的 DSH 插件精选源数据仓库。
 
-本仓库只保存插件的**关键信息**：名称、标题、描述、作者、图标、仓库地址、分类和关键词。版本号、下载量、Star 数不在仓库中维护，由维护者的本地 `deploy.sh` 在发布时自动补齐 npm 版本/下载量与 GitHub Stars，按排序规则生成最终的 DSH 插件市场索引（`format: 1`）并发布到：
+本仓库保存插件的**收录信息**：名称、标题、描述、作者、图标、主页、仓库地址、分类、标签和关键词。标题与描述支持按语言组织；版本号、下载量、Star 数不在仓库中维护，由维护者的本地 `deploy.sh` 在发布时从 npm 与 GitHub 自动补齐，并生成最终的 DSH 插件市场索引（`format: 1`）发布到：
 
 ```text
 https://skillpie.cn/api/plugins/index.json
@@ -10,11 +10,11 @@ https://skillpie.cn/api/plugins/index.json
 
 > 仓库根目录的 [`index.json`](index.json) 是收录源数据，经过本地发布流程补全数据后才是可被 DSH 消费的最终索引。
 
-当前收录 9999 个插件：包含原有 13 个 SkillPie/合作插件、dsh-m 与 dshmarket 目录中的插件，以及 npm 关键词搜索补充的插件（不收录插件市场类竞品）。
+当前首版收录 5000 个插件：从原有候选插件中按综合质量评分筛选（近一周 npm 下载量 65% + GitHub Stars 35%，均取对数），并保留 SkillPie 推广位与精选位。不收录插件市场类竞品。
 
 ## 参与维护
 
-`index.json` 支持通过 Pull Request 更新。提交 PR 时只需要提供/修改关键信息，不需要填写版本号、下载量、Star 数：
+`index.json` 支持通过 Pull Request 更新。提交 PR 时只需要提供/修改收录信息，不需要填写版本号、下载量、Star 数：
 
 1. Fork 本仓库并创建分支；
 2. 修改根目录 `index.json`；
@@ -25,11 +25,15 @@ https://skillpie.cn/api/plugins/index.json
 
 ## 索引字段
 
-- 顶层：`format`、`title`、`description`、`metadata`（分类、标签）、`plugins`。
-- 每个插件：`name`、`title`、`description`、`author`、`icon`（可选）、`metadata`、`repository`。
+- 顶层：`format`、`title`、`description`、`metadata`（`categories`、`labels`）、`plugins`。
+- 每个插件：`name`、`title`、`description`、`author`、`icon`（可选）、`homepage`（可选）、`metadata`、`repository`。
+- `title`、`description` 以及分类/标签的 `title` 支持本地化：可以写普通字符串，也可以写带语言键的对象，例如 `{ "en": "Featured", "zh": "社区精选" }`。对象必须包含 `en`，每个值都必须是非空字符串。
 - `metadata.category` 引用顶层 `metadata.categories` 中的分类 ID。
 - `metadata.keywords` 是字符串数组。
-- 不要提交 `versions`、`metadata.sortKeys` 或任何下载量/Star 快照数据，它们由本地发布流程根据最新 npm/GitHub 数据生成。
+- `metadata.labels` 引用顶层 `metadata.labels` 中声明的标签 ID，不能重复；每个标签在顶层用 `title` 声明显示名称。
+- `repository.url` 是 GitHub 仓库地址；`repository.directory` 可选，是相对于仓库根目录的 POSIX 路径，只在包位于 monorepo 子目录时填写。
+- 不要提交 `versions`、`metadata.sortKeys` 或任何下载量/Star 快照数据，它们由本地发布流程根据最新 npm/GitHub 数据生成。发布流程还会从 npm 最新版本补齐缺失的 `homepage`、`repository.directory` 和 `versions[].engines.dsh`。
+- 发布后的 `metadata.sortKeys` 使用 `npm_weekly_downloads`（npm 近一周下载量）与 `github_stars`（GitHub Stars）；每个插件保留一条最新 npm 版本记录。
 
 ## 本地校验
 

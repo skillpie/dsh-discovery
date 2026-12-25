@@ -1,6 +1,6 @@
 # 贡献指南
 
-欢迎提交 PR 增加或更新 DSH 插件。本仓库只维护插件的关键信息，版本号、下载量、Star 数由发布流程自动补全。
+欢迎提交 PR 增加或更新 DSH 插件。本仓库只维护插件的收录信息，版本号、下载量、Star 数及 npm 中的主页、子目录与 DSH 兼容范围由发布流程自动补全。
 
 ## 新增插件
 
@@ -8,13 +8,16 @@
 2. 尽量复用 `metadata.categories` 中已有分类；只有确实需要时才新增分类，并在 PR 描述里说明。
 3. `name` 必须是 npm 包名或唯一插件标识，不能与其他条目重复。
 4. 填写 `title`、`description`、`author`、`repository.url`、`metadata.category`、`metadata.keywords`；有图标时填写可公开访问的 http(s) 图片地址。
-5. 不要添加 `versions`、`metadata.sortKeys`（下载量、Stars）等由发布流程生成的字段。
+5. `title` 和 `description` 可以写普通字符串，也可以写本地化对象，例如 `{ "en": "Terminal Bar", "zh": "终端栏" }`；对象必须包含 `en`，每个语言的值都必须非空。`title` 的本地化格式、`metadata.labels` 的声明与引用写法可参考现有 `index.json`。
+6. 有公开主页时填写 `homepage`；插件位于 monorepo 子目录时填写 `repository.directory`（安全、相对仓库根目录的 POSIX 路径）。缺少时发布流程会尝试从 npm 最新版本补齐。
+7. 不要添加 `versions`、`metadata.sortKeys`（下载量、Stars）等由发布流程生成的字段。
 
 ## 更新插件
 
 - 修改对应插件的关键信息字段，不要删除无关条目。
-- 例如更新 `title`、`description`、`icon`、`repository.url`、分类或关键词。
-- 版本号、下载量、Star 数不在这里更新，发布脚本每天会从 npm / GitHub 拉取最新数据。
+- 例如更新 `title`、`description`、`icon`、`homepage`、`repository`、分类、标签或关键词。
+- `metadata.labels` 只能引用顶层 `metadata.labels` 中已有的标签 ID；确实需要新标签时，在顶层声明其本地化 `title` 并在 PR 中说明。
+- 版本号、下载量、Star 数、`versions[].engines.dsh` 不在这里更新，发布脚本每天会从 npm / GitHub 拉取最新数据。
 
 ## 校验
 
