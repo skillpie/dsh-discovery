@@ -227,7 +227,7 @@
         "en": "DSH free shared models, SKILL creation & monetization, and a coupon assistant — install SkillPie's TokenBank, SKILL marketplace, and WeCoup in one click. Note: registers HTTP routes without DSH route admission."
       },
       "author": "鹿Sir",
-      "icon": "https://skillpie.cn/api/uploads/images/plugin-dsh-tokenbank-provider-icon.svg?v=2",
+      "icon": "https://bank.skillpie.cn/favicon.svg?v=coral-anchor-orange",
       "metadata": {
         "category": "014f8f9c-c152-4276-985d-341e65ef6511",
         "keywords": [],
