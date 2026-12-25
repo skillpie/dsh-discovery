@@ -1,7 +1,7 @@
 {
   "format": 1,
   "title": "社区精选",
-  "description": "SkillPie 收录的 DSH 精选插件目录",
+  "description": "SkillPie 收录的 DSH 精选插件目录。GitHub：https://github.com/skillpie/dsh-discovery；新插件收录方式：Fork 仓库并修改 index.json，运行 node scripts/validate-index.mjs 校验后提交 Pull Request，详见 CONTRIBUTING.md。",
   "metadata": {
     "categories": {
       "fe1d7763-c0cd-4f5c-88a3-cd8a58068a47": {
