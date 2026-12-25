@@ -110850,6 +110850,40 @@
       "repository": {
         "url": "https://github.com/1151104369/dsh-bili-bg"
       }
+    },
+    {
+      "name": "dsh-account-balance-hub",
+      "title": {
+        "zh": "账户余额中心",
+        "en": "Account Balance Hub"
+      },
+      "description": {
+        "zh": "在 DSH 左侧栏用户栏上方显示当前模型的账户余额或套餐额度，支持 DeepSeek 官方高峰/空闲时段与每百万 tokens 参考价，并从 DeepSeek 官方价格页和 models.dev 后台自动同步最新单价。内置 20 个主流服务商目录，可手动查看余额、就地配置查询 Key；凭据只由 DSH 宿主保存和使用。",
+        "en": "Shows the current model's account balance or plan quota above the DSH sidebar user bar, with official DeepSeek peak/off-peak token pricing auto-synced from DeepSeek's pricing page and models.dev. Includes a 20-provider manual directory with in-panel query-key setup; credentials are stored and used only by the DSH Host."
+      },
+      "author": "Guo Jiaqi",
+      "icon": "https://raw.githubusercontent.com/GuojiaqiGJQ/dsh-account-balance-hub/main/icon.svg",
+      "metadata": {
+        "category": "014f8f9c-c152-4276-985d-341e65ef6511",
+        "keywords": [
+          "账户余额",
+          "余额",
+          "额度",
+          "token价格",
+          "价格同步",
+          "DeepSeek",
+          "Kimi",
+          "MiniMax",
+          "models.dev",
+          "account balance",
+          "quota",
+          "token pricing"
+        ]
+      },
+      "repository": {
+        "url": "https://github.com/GuojiaqiGJQ/dsh-account-balance-hub"
+      },
+      "homepage": "https://github.com/GuojiaqiGJQ/dsh-account-balance-hub#readme"
     }
   ]
 }
