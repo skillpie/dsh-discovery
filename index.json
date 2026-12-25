@@ -145517,22 +145517,6 @@
       "icon": "https://raw.githubusercontent.com/SpongeBaby-124/ink-relief-dsh/main/assets/icon.png"
     },
     {
-      "name": "dsh-tokenbank",
-      "title": "Tokenbank",
-      "description": {
-        "zh": "DSH 免费模型插件：注册免费领 TOKEN，一键接入 TokenBank 免费模型并自动同步；支持会员专享模型、余额与微信充值、TOKEN 交易行情与排行榜、API Key 托管生息和低余额提醒。官网：https://bank.skillpie.cn",
-        "en": "DSH 免费模型插件：注册免费领 TOKEN，一键接入 TokenBank 免费模型并自动同步；支持会员专享模型、余额与微信充值、TOKEN 交易行情与排行榜、API Key 托管生息和低余额提醒。官网：https://bank.skillpie.cn"
-      },
-      "author": "skillpie",
-      "metadata": {
-        "category": "014f8f9c-c152-4276-985d-341e65ef6511",
-        "keywords": []
-      },
-      "repository": {
-        "url": "https://github.com/skillpie/dsh-plugins"
-      }
-    },
-    {
       "name": "dsh-union-search",
       "title": "Union Search",
       "description": {
