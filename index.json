@@ -99756,28 +99756,6 @@
       }
     },
     {
-      "name": "@ebony-vinyl/dsh-our-free-model",
-      "title": {
-        "en": "Our Free Model",
-        "zh": "Our Free Model"
-      },
-      "description": {
-        "zh": "Our Free Model (OFM) — 本地 AI 模型网关，支持桌面应用、独立服务和 DeepSeek Harness (DSH) 插件。统一接入免费模型、账号渠道与自带 API Key 的模型，提供 OpenAI 兼容接口和用量统计。",
-        "en": "Our Free Model (OFM) — 本地 AI 模型网关，支持桌面应用、独立服务和 DeepSeek Harness (DSH) 插件。统一接入免费模型、账号渠道与自带 API Key 的模型，提供 OpenAI 兼容接口和用量统计。"
-      },
-      "author": "Ebony-Vinyl",
-      "metadata": {
-        "category": "014f8f9c-c152-4276-985d-341e65ef6511",
-        "keywords": [],
-        "labels": [
-          "bilingual-docs"
-        ]
-      },
-      "repository": {
-        "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
-      }
-    },
-    {
       "name": "dsh-union-taskboard",
       "title": {
         "en": "Union Taskboard",
@@ -107646,28 +107624,6 @@
       },
       "repository": {
         "url": "https://github.com/LinXueyuanStdio/dsh-invest"
-      }
-    },
-    {
-      "name": "awesome-dsh-plugin",
-      "title": {
-        "en": "Awesome Dsh Plugin",
-        "zh": "Awesome Dsh Plugin"
-      },
-      "description": {
-        "zh": "A curated list of DeepSeek Harness (dsh) plugins · DeepSeek Harness 插件精选列表",
-        "en": "A curated list of DeepSeek Harness (dsh) plugins · DeepSeek Harness 插件精选列表"
-      },
-      "author": "awesome-dsh-plugin",
-      "metadata": {
-        "category": "838d84e6-35e8-4dee-b88b-28bb07d76ffd",
-        "keywords": [],
-        "labels": [
-          "bilingual-docs"
-        ]
-      },
-      "repository": {
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
       }
     },
     {
