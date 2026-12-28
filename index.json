@@ -110806,6 +110806,40 @@
       "repository": {
         "url": "https://github.com/1151104369/dsh-bili-bg"
       }
+    },
+    {
+      "name": "dsh-chat-style",
+      "title": {
+        "en": "Reading Focus",
+        "zh": "阅读专注"
+      },
+      "description": {
+        "en": "Save separate phone and desktop reading styles, choose from 21 offline fonts, search chats and tap to insert optional AI suggestions.",
+        "zh": "手机与电脑分别保存排版，提供 15 套风格、21 款离线字体、沉浸阅读、会话搜索、「讲人话」和可关闭的 AI 补全。"
+      },
+      "author": "AIMAN.World · 聚身之家",
+      "icon": "https://raw.githubusercontent.com/Azhu9701/dsh-chat-style/main/assets/icon-180.png",
+      "homepage": "https://github.com/Azhu9701/dsh-chat-style#readme",
+      "repository": {
+        "url": "https://github.com/Azhu9701/dsh-chat-style"
+      },
+      "metadata": {
+        "category": "be48146f-0cb0-42b6-8f00-1ac42c837b10",
+        "keywords": [
+          "reading",
+          "typography",
+          "mobile",
+          "手机阅读",
+          "沉浸阅读",
+          "阅读",
+          "排版",
+          "会话切换",
+          "AI 补全"
+        ],
+        "labels": [
+          "bilingual-docs"
+        ]
+      }
     }
   ]
 }
