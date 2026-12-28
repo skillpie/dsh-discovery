@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Curated DSH plugin metadata source; final market index is built and published locally.",
+  "description": "[Deprecated] Superseded by the SkillPie platform and dsh-featured; no longer maintained.",
   "scripts": {
     "test": "node scripts/validate-index.mjs"
   }
